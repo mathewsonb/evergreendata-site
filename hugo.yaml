@@ -114,7 +114,16 @@ params:
           - icon: "fas fa-external-link-alt"
             url: "https://vivida.evergreendata.me/"
           - icon: "fab fa-github"
-            url: "https://github.com/mathewsonb/vivida_app"
+            url: "https://github.com/mathewsonb/vivida_app"            
+      - title: "S/V Calypso Showcase Website"
+        description: "Custom website to showcase S/V Calypso for private sale."
+        image: "images/projects/calypso_website.jpg"
+        tags: ["React", "PostgreSQL", "Python", "JavaScript"]
+        links:
+          - icon: "fas fa-external-link-alt"
+            url: "https://calypso.evergreendata.me/"
+          - icon: "fab fa-github"
+            url: "https://github.com/mathewsonb/calypso"
 
   # Contact Section
   contact:
